@@ -1,0 +1,22 @@
+{
+    "methods": [
+        {
+            "method": "Leon",
+            "estimators": [
+                1
+            ]
+        },
+        {
+            "method": "Precision squared",
+            "estimators": [
+                5
+            ]
+        },
+        {
+            "method": "Additive noise model",
+            "estimators": [
+                1
+            ]
+        }
+    ]
+}
